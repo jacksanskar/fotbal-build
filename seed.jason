@@ -1,0 +1,24 @@
+{
+  "teams": {
+    "barcelona_2009": {
+      "name": "Barcelona 2009",
+      "players": [
+        {"id":"messi","name":"Lionel Messi","rating":95,"position":"RW"},
+        {"id":"xavi","name":"Xavi","rating":92,"position":"CM"},
+        {"id":"iniesta","name":"Andres Iniesta","rating":91,"position":"CM"},
+        {"id":"puyol","name":"Carles Puyol","rating":88,"position":"CB"},
+        {"id":"valdes","name":"Victor Valdes","rating":86,"position":"GK"}
+      ]
+    },
+    "arsenal_2024": {
+      "name":"Arsenal 2024",
+      "players":[
+        {"id":"saka","name":"Bukayo Saka","rating":87,"position":"RW"},
+        {"id":"rice","name":"Declan Rice","rating":86,"position":"CM"},
+        {"id":"saliba","name":"William Saliba","rating":85,"position":"CB"},
+        {"id":"ramsdale","name":"Aaron Ramsdale","rating":82,"position":"GK"},
+        {"id":"jesus","name":"Gabriel Jesus","rating":86,"position":"ST"}
+      ]
+    }
+  }
+}
